@@ -7,13 +7,13 @@
 | | ФИО | GitHub |
 |---|---|---|
 | Номер команды | | |
-| Студент 1 | | |
+| Студент 1 |Айдарханов Адилхан | horizonqq |
 | Студент 2 | | |
 
 Ссылка на файл Figma команды (тот же файл, что в задании 1):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/design/TpVqLFf5WkokAZKfVegJj0/Untitled?m=auto&t=6EydeED6cMwyiS5E-6
 ```
 
 ## Условие
